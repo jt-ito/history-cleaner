@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>History Cleaner — Settings</title>
+  <link rel="stylesheet" href="settings.css" />
+</head>
+<body class="dark">
+
+  <div class="page">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="3 6 5 6 21 6"></polyline>
+            <path d="M19 6l-1 14H6L5 6"></path>
+            <path d="M10 11v6"></path><path d="M14 11v6"></path>
+            <path d="M9 6V4h6v2"></path>
+          </svg>
+        </div>
+        <span class="brand-name">History Cleaner</span>
+      </div>
+      <nav class="nav">
+        <a class="nav-item active" data-section="data">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          Data Types
+        </a>
+        <a class="nav-item" data-section="schedule">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Auto-Clear Schedule
+        </a>
+        <a class="nav-item" data-section="appearance">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          Appearance
+        </a>
+        <a class="nav-item" data-section="about">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          About
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+
+      <!-- ── Data Types ── -->
+      <section class="content-section active" id="section-data">
+        <div class="section-header">
+          <h2>Data Types</h2>
+          <p class="section-desc">Choose which data the extension will clear when you click "Clear Now" or when auto-clear fires.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-list">
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Browsing History</div>
+                <div class="setting-desc">URLs you have visited in the browser</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_history" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Cookies</div>
+                <div class="setting-desc">Stored cookie data from websites</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_cookies" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Cached Images &amp; Files</div>
+                <div class="setting-desc">Locally cached resources to speed up page loads</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_cache" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Download History</div>
+                <div class="setting-desc">List of files you have downloaded (files are not deleted)</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_downloads" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Autofill / Form Data</div>
+                <div class="setting-desc">Data saved in form fields (names, addresses, etc.)</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_formData" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Saved Passwords</div>
+                <div class="setting-desc">Passwords stored by the browser's password manager</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_passwords" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Local Storage</div>
+                <div class="setting-desc">Website local storage data (site preferences, tokens, etc.)</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_localStorage" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="setting-row last">
+              <div class="setting-info">
+                <div class="setting-title">IndexedDB</div>
+                <div class="setting-desc">Structured website database storage</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_indexedDB" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="row-actions">
+          <button class="btn-secondary" id="selectAll">Select All</button>
+          <button class="btn-secondary" id="deselectAll">Deselect All</button>
+        </div>
+      </section>
+
+      <!-- ── Auto-Clear Schedule ── -->
+      <section class="content-section" id="section-schedule">
+        <div class="section-header">
+          <h2>Auto-Clear Schedule</h2>
+          <p class="section-desc">Automatically clear selected data at a set interval. This feature is <strong>off by default</strong>.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-list">
+            <div class="setting-row last">
+              <div class="setting-info">
+                <div class="setting-title">Enable Auto-Clear</div>
+                <div class="setting-desc">Periodically clear data in the background using the Chrome Alarms API</div>
+              </div>
+              <label class="toggle">
+                <input type="checkbox" id="s_autoClear" />
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="scheduleCard">
+          <div class="card-title">Clear Interval</div>
+          <div class="interval-grid">
+            <label class="interval-option">
+              <input type="radio" name="interval" value="15" />
+              <span class="interval-label">15 min</span>
+            </label>
+            <label class="interval-option">
+              <input type="radio" name="interval" value="30" />
+              <span class="interval-label">30 min</span>
+            </label>
+            <label class="interval-option">
+              <input type="radio" name="interval" value="60" />
+              <span class="interval-label">1 hour</span>
+            </label>
+            <label class="interval-option">
+              <input type="radio" name="interval" value="360" />
+              <span class="interval-label">6 hours</span>
+            </label>
+            <label class="interval-option">
+              <input type="radio" name="interval" value="720" />
+              <span class="interval-label">12 hours</span>
+            </label>
+            <label class="interval-option">
+              <input type="radio" name="interval" value="1440" />
+              <span class="interval-label">24 hours</span>
+            </label>
+            <label class="interval-option">
+              <input type="radio" name="interval" value="10080" />
+              <span class="interval-label">1 week</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card" id="scheduleRangeCard">
+          <div class="card-title">Time Period for Auto-Clear</div>
+          <div class="card-desc">Which history window should be cleared each time the alarm fires?</div>
+          <div class="radio-list">
+            <label class="radio-item">
+              <input type="radio" name="autoPeriod" value="3600000" />
+              <span class="radio-dot"></span>
+              Last hour
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="autoPeriod" value="86400000" checked />
+              <span class="radio-dot"></span>
+              Last 24 hours
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="autoPeriod" value="604800000" />
+              <span class="radio-dot"></span>
+              Last 7 days
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="autoPeriod" value="2592000000" />
+              <span class="radio-dot"></span>
+              Last 30 days
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="autoPeriod" value="0" />
+              <span class="radio-dot"></span>
+              All Time
+            </label>
+          </div>
+        </div>
+
+        <div class="status-card" id="scheduleStatus"></div>
+      </section>
+
+      <!-- ── Appearance ── -->
+      <section class="content-section" id="section-appearance">
+        <div class="section-header">
+          <h2>Appearance</h2>
+          <p class="section-desc">Customize the look and feel of History Cleaner.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-list">
+            <div class="setting-row last">
+              <div class="setting-info">
+                <div class="setting-title">Theme</div>
+                <div class="setting-desc">Switch between dark and light mode</div>
+              </div>
+              <div class="theme-toggle-group">
+                <button class="theme-chip active" id="themeDark">Dark</button>
+                <button class="theme-chip" id="themeLight">Light</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── About ── -->
+      <section class="content-section" id="section-about">
+        <div class="section-header">
+          <h2>About</h2>
+        </div>
+        <div class="card about-card">
+          <div class="about-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="3 6 5 6 21 6"></polyline>
+              <path d="M19 6l-1 14H6L5 6"></path>
+              <path d="M10 11v6"></path><path d="M14 11v6"></path>
+              <path d="M9 6V4h6v2"></path>
+            </svg>
+          </div>
+          <div class="about-title">History Cleaner</div>
+          <div class="about-version">Version 1.0.0</div>
+          <div class="about-desc">A modern, privacy-first browser extension to keep your browsing data clean. Supports manual clearing with custom time ranges, per-type data selection, and scheduled auto-clear.</div>
+          <div class="about-perms">
+            <div class="perm-title">Required Permissions</div>
+            <div class="perm-list">
+              <span class="perm-tag">browsingData</span>
+              <span class="perm-tag">storage</span>
+              <span class="perm-tag">alarms</span>
+              <span class="perm-tag">history</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Save bar -->
+      <div class="save-bar">
+        <span class="save-status" id="saveStatus"></span>
+        <button class="btn-primary" id="saveBtn">Save Settings</button>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="confirmModal">
+    <div class="modal">
+      <div class="modal-icon" id="modalIcon"></div>
+      <div class="modal-title" id="modalTitle"></div>
+      <div class="modal-desc" id="modalDesc"></div>
+      <div class="modal-actions">
+        <button class="modal-btn cancel" id="modalCancel">Cancel</button>
+        <button class="modal-btn confirm" id="modalConfirm">Yes, enable it</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+</html>
